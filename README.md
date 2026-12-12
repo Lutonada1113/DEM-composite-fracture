@@ -24,7 +24,7 @@ python run_case.py interface-weak --check
 `bash run_platform.sh main` 按顺序运行下表 13 个工况。铺层验证和返修对照组分别启动，见后续小节。
 
 | 算例 | 单独运行命令 |
-| --- | --- | --- |
+| --- | --- |
 | SENT 30° | `python run_case.py sent-30` |
 | SENT 45° | `python run_case.py sent-45` |
 | SENT 60° | `python run_case.py sent-60` |
