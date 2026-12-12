@@ -1,0 +1,92 @@
+{
+  "meshes/verification/verification1.msh": {
+    "sha256": "072464c852ccf366ffe709e341d8bf0d5caaec9221bee673b9528bdb96cfe327",
+    "nodes": 25368,
+    "triangles": 50494
+  },
+  "meshes/SENT1/SENT30/SENT30.msh": {
+    "sha256": "4d1e62d528ba279262ed2d2e6fe7f47c07c30a33e8666c8522c9ae82d116fdae",
+    "nodes": 6272,
+    "triangles": 12349
+  },
+  "meshes/SENT1/SENT45/SENT45.msh": {
+    "sha256": "3ed427b55c5687a5834349f2bb18fb576e7c8a4dc4740edf2f98017b3589392c",
+    "nodes": 7112,
+    "triangles": 14018
+  },
+  "meshes/SENT1/SENT60/SENT60.msh": {
+    "sha256": "52883354969fbdb5f443e1def3641fe2c0c3e784e9ed819b96f11a3f05b8c9de",
+    "nodes": 6286,
+    "triangles": 12377
+  },
+  "meshes/SENT1/SENT90/SENT90.msh": {
+    "sha256": "79c4e007655ea80b907b357d17dc64eda3e595ddeb0bbaf4d53c99545ed06c50",
+    "nodes": 9549,
+    "triangles": 18872
+  },
+  "meshes/circlehole1/circlehole-m0.15.msh": {
+    "sha256": "cb459782c787e81161f78f4d575ef06f3fffaf19cec2237855842eb5f546ddb4",
+    "nodes": 21088,
+    "triangles": 41631
+  },
+  "meshes/hole/C.msh": {
+    "sha256": "884f5f178ba7b8f566fd31506e2a46cf30ec6298376a46c419cba21e64e70eba",
+    "nodes": 9565,
+    "triangles": 18825
+  },
+  "meshes/hole/T.msh": {
+    "sha256": "32f425257957f7257ebaf3fbec2e65a19f576b505f031059490b4ca9a335e452",
+    "nodes": 10440,
+    "triangles": 20535
+  },
+  "meshes/hole/S.msh": {
+    "sha256": "a8467456d3f18f9172c94f2edcee9a11ee5b980507b9f9e08ef3ae5a4b7b7902",
+    "nodes": 9587,
+    "triangles": 18854
+  },
+  "meshes/interface/interface_slot_001.msh": {
+    "sha256": "f0d95360bc9eba0424fcd851a8cc9930c17928927f8868b5cb8f15c2dcb48f8f",
+    "nodes": 15515,
+    "triangles": 30736
+  },
+  "meshes/SENT45beta_wide_sector.msh": {
+    "sha256": "d591c53b66e00b540c69bda6969a325ef243505cd19b25179160f274067c4d1b",
+    "nodes": 10398,
+    "triangles": 20542
+  },
+  "meshes/circlehole1/circlehole-m0.1.msh": {
+    "sha256": "a240fab569e5c2bf806e0b24204f2e9f1aee1d01e1dd4667b61e73ac551aa3e4",
+    "nodes": 40711,
+    "triangles": 80711
+  },
+  "meshes/circlehole1/circlehole-m0.2.msh": {
+    "sha256": "a28fec501a09173e02780e19b83e3dd188f92c9b3538d6241a13e278cf9c7c7a",
+    "nodes": 11799,
+    "triangles": 23169
+  },
+  "meshes/circlehole1/circlehole-m0.3.msh": {
+    "sha256": "29be60cf64cf4103f30090a4b1612ea448b7d518a320740a322be69eccee2ec5",
+    "nodes": 5890,
+    "triangles": 11452
+  },
+  "meshes/circlehole1/circlehole-m0.5.msh": {
+    "sha256": "800f938594fbe392779f2366f448d97e94c7098fe1e5f60def7f80060d9fa281",
+    "nodes": 2756,
+    "triangles": 5277
+  },
+  "meshes/circlehole1/circlehole-m0.8.msh": {
+    "sha256": "4193d8b8df8cbdd291dd397ac72db09200608d55a215fb4c26ef73f931d82642",
+    "nodes": 1754,
+    "triangles": 3302
+  },
+  "meshes/circlehole1/circlehole-m1.2.msh": {
+    "sha256": "ddf7544bb6ecf5b7ec13be5e0c9a21f1c348c97a122df3143f3dbb4b0ffa2ce8",
+    "nodes": 930,
+    "triangles": 1705
+  },
+  "meshes/circlehole1/circlehole-m2.msh": {
+    "sha256": "ea1d49bf11f287c775faa83f9375e2472a712da3c9660b117e957d76660a83b9",
+    "nodes": 418,
+    "triangles": 730
+  }
+}

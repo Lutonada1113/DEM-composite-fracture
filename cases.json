@@ -1,0 +1,835 @@
+{
+  "verification-m1-A1-uniform": {
+    "runner": "standard",
+    "case": "verification-m1-A1-uniform",
+    "seed": 1234,
+    "groups": [
+      "verification"
+    ],
+    "description": "Layup 1, uniform loading, A1 (equivalent to A2 in 2D)",
+    "archived_case": "tmp/revision_20261201/archive/results/verification-m1-A1-uniform/run.json",
+    "uses_standard_training_module": true
+  },
+  "verification-m1-A3-uniform": {
+    "runner": "studies",
+    "case": "verification-m1-A3-uniform",
+    "seed": 1234,
+    "groups": [
+      "verification"
+    ],
+    "description": "Layup 1, A3 at beta=0.2, ply-oriented input for Fig. 5",
+    "layers": [
+      3,
+      128,
+      128,
+      64,
+      3
+    ],
+    "entry": "run_material_chart.py",
+    "archived_case": "output/20261205_verification_A3_GPU/runs/material-chart/result/run.json"
+  },
+  "verification-m1-A1-refined": {
+    "runner": "standard",
+    "case": "verification-m1-A1-refined",
+    "seed": 1234,
+    "groups": [
+      "extra"
+    ],
+    "description": "Layup 1, separate run refining the 0.014–0.015 mm interval"
+  },
+  "sent-30": {
+    "runner": "standard",
+    "case": "sent-30",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "sent"
+    ],
+    "description": "SENT 30 degrees, rectangular notch, beta=300",
+    "archived_case": "tmp/revision_20261201/archive/results/sent-30/run.json",
+    "uses_standard_training_module": true
+  },
+  "sent-45": {
+    "runner": "standard",
+    "case": "sent-45",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "sent"
+    ],
+    "description": "SENT 45 degrees, rectangular notch, beta=300",
+    "archived_case": "tmp/revision_20261201/archive/results/sent-45/run.json",
+    "uses_standard_training_module": true
+  },
+  "sent-60": {
+    "runner": "standard",
+    "case": "sent-60",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "sent"
+    ],
+    "description": "SENT 60 degrees, rectangular notch, beta=300",
+    "archived_case": "tmp/revision_20261201/archive/results/sent-60/run.json"
+  },
+  "sent-90": {
+    "runner": "standard",
+    "case": "sent-90",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "sent"
+    ],
+    "description": "SENT 90 degrees, rectangular notch, beta=300",
+    "archived_case": "tmp/revision_20261201/archive/results/sent-90/run.json"
+  },
+  "openhole-0": {
+    "runner": "studies",
+    "case": "openhole-0",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "openhole"
+    ],
+    "description": "Open-hole plate, 0 degrees, nominal 0.15 mm mesh",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261204_openhole_network_gpu/runs/dem/openhole-0-net-large/result/run.json"
+  },
+  "openhole-15": {
+    "runner": "studies",
+    "case": "openhole-15",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "openhole"
+    ],
+    "description": "Open-hole plate, 15 degrees, nominal 0.15 mm mesh",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261204_openhole_network_gpu/runs/dem/openhole-15-net-large/result/run.json"
+  },
+  "openhole-30": {
+    "runner": "studies",
+    "case": "openhole-30",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "openhole"
+    ],
+    "description": "Open-hole plate, 30 degrees, nominal 0.15 mm mesh",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261204_openhole_network_gpu/runs/dem/openhole-30-net-large/result/run.json"
+  },
+  "openhole-45": {
+    "runner": "studies",
+    "case": "openhole-45",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "openhole"
+    ],
+    "description": "Open-hole plate, 45 degrees, nominal 0.15 mm mesh",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261204_openhole_network_gpu/runs/dem/openhole-45-net-large/result/run.json"
+  },
+  "openhole-60": {
+    "runner": "studies",
+    "case": "openhole-60",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "openhole"
+    ],
+    "description": "Open-hole plate, 60 degrees, nominal 0.15 mm mesh",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261204_openhole_network_gpu/runs/dem/openhole-60-net-large/result/run.json"
+  },
+  "hole-C": {
+    "runner": "holes",
+    "case": "hole-C",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "hole-shapes"
+    ],
+    "description": "Equal-area circular opening, 0.005 mm increments",
+    "archived_case": "output/hole-C-half-step_remote_20261130/results/hole-C-half-step/run.json"
+  },
+  "hole-T": {
+    "runner": "holes",
+    "case": "hole-T",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "hole-shapes"
+    ],
+    "description": "Equal-area triangular opening, 0.005 mm increments",
+    "archived_case": "output/hole-T-half-step_remote_20261130/results/hole-T-half-step/run.json"
+  },
+  "hole-S": {
+    "runner": "holes",
+    "case": "hole-S",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "hole-shapes"
+    ],
+    "description": "Equal-area square opening, 0.005 mm increments",
+    "archived_case": "output/hole-S-half-step_remote_20261130/results/hole-S-half-step/run.json"
+  },
+  "hole-T-refined": {
+    "runner": "holes",
+    "case": "hole-T-refined",
+    "seed": 1234,
+    "groups": [
+      "extra"
+    ],
+    "description": "Triangle field for Fig. 13, 0.001 mm increments after U=0.200 mm",
+    "archived_case": "output/hole-T-refined-020_remote_20261130/results/hole-T-refined-020/run.json"
+  },
+  "interface-weak": {
+    "runner": "interface",
+    "case": "interface-weak",
+    "seed": 1234,
+    "groups": [
+      "main",
+      "interface"
+    ],
+    "description": "Weak band, local B-spline, drive penalty off, 0.10 mm x 0.01 mm notch",
+    "archived_case": "output/interface-three-trials_20261130/gpu/results/spline-no-drive/run.json"
+  },
+  "beta-1": {
+    "runner": "studies",
+    "case": "beta-1",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "beta"
+    ],
+    "description": "SENT45 sector-refined mesh, beta=1",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/sent45_beta_sector_20261203/jobs/dem/beta-1/result/run.json"
+  },
+  "beta-10": {
+    "runner": "studies",
+    "case": "beta-10",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "beta"
+    ],
+    "description": "SENT45 sector-refined mesh, beta=10",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/sent45_beta_sector_20261203/jobs/dem/beta-10/result/run.json"
+  },
+  "beta-100": {
+    "runner": "studies",
+    "case": "beta-100",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "beta"
+    ],
+    "description": "SENT45 sector-refined mesh, beta=100",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/sent45_beta_sector_20261203/jobs/dem/beta-100/result/run.json"
+  },
+  "beta-300": {
+    "runner": "studies",
+    "case": "beta-300",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "beta"
+    ],
+    "description": "SENT45 sector-refined mesh, beta=300",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/sent45_beta_sector_20261203/jobs/dem/beta-300/result/run.json"
+  },
+  "beta-146842": {
+    "runner": "studies",
+    "case": "beta-146842",
+    "seed": 1234,
+    "groups": [
+      "extra"
+    ],
+    "description": "SENT45, beta=146842, response-letter trial",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261205_SENT45_beta_146842/dem/result/run.json"
+  },
+  "loading-label1": {
+    "runner": "studies",
+    "case": "loading-label1",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 1",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label1/result/run.json"
+  },
+  "loading-label3": {
+    "runner": "studies",
+    "case": "loading-label3",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 3",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label3/result/run.json"
+  },
+  "loading-label6": {
+    "runner": "studies",
+    "case": "loading-label6",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 6",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label6/result/run.json"
+  },
+  "loading-label9": {
+    "runner": "studies",
+    "case": "loading-label9",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 9",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label9/result/run.json"
+  },
+  "loading-label15": {
+    "runner": "studies",
+    "case": "loading-label15",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 15",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ]
+  },
+  "loading-label23": {
+    "runner": "studies",
+    "case": "loading-label23",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 23",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label23/result/run.json"
+  },
+  "loading-label35": {
+    "runner": "studies",
+    "case": "loading-label35",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "loading"
+    ],
+    "description": "Open-hole 30 degrees, loading study, setting 35",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/loading-label35/result/run.json"
+  },
+  "length-0.2": {
+    "runner": "studies",
+    "case": "length-0.2",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "length"
+    ],
+    "description": "Open-hole 30 degrees, length study, setting 0.2",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/length-0.2/result/run.json"
+  },
+  "length-0.3": {
+    "runner": "studies",
+    "case": "length-0.3",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "length"
+    ],
+    "description": "Open-hole 30 degrees, length study, setting 0.3",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/length-0.3/result/run.json"
+  },
+  "length-0.416": {
+    "runner": "studies",
+    "case": "length-0.416",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "length"
+    ],
+    "description": "Open-hole 30 degrees, length study, setting 0.416",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ]
+  },
+  "length-0.8": {
+    "runner": "studies",
+    "case": "length-0.8",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "length"
+    ],
+    "description": "Open-hole 30 degrees, length study, setting 0.8",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/length-0.8/result/run.json"
+  },
+  "length-1.2": {
+    "runner": "studies",
+    "case": "length-1.2",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "length"
+    ],
+    "description": "Open-hole 30 degrees, length study, setting 1.2",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/length-1.2/result/run.json"
+  },
+  "mesh-0.1": {
+    "runner": "studies",
+    "case": "mesh-0.1",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.1",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-0.1/result/run.json"
+  },
+  "mesh-0.15": {
+    "runner": "studies",
+    "case": "mesh-0.15",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.15",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ]
+  },
+  "mesh-0.2": {
+    "runner": "studies",
+    "case": "mesh-0.2",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.2",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-0.2/result/run.json"
+  },
+  "mesh-0.3": {
+    "runner": "studies",
+    "case": "mesh-0.3",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.3",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-0.3/result/run.json"
+  },
+  "mesh-0.5": {
+    "runner": "studies",
+    "case": "mesh-0.5",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.5",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-0.5/result/run.json"
+  },
+  "mesh-0.8": {
+    "runner": "studies",
+    "case": "mesh-0.8",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 0.8",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-0.8/result/run.json"
+  },
+  "mesh-1.2": {
+    "runner": "studies",
+    "case": "mesh-1.2",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 1.2",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-1.2/result/run.json"
+  },
+  "mesh-2": {
+    "runner": "studies",
+    "case": "mesh-2",
+    "seed": 1234,
+    "groups": [
+      "sensitivity",
+      "mesh"
+    ],
+    "description": "Open-hole 30 degrees, mesh study, setting 2",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/mesh-2/result/run.json"
+  },
+  "sent-45-modal-history": {
+    "runner": "studies",
+    "case": "sent-45-modal-history",
+    "seed": 1234,
+    "groups": [
+      "history"
+    ],
+    "description": "SENT45, sum of separate modal maxima",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ]
+  },
+  "sent-45-total-history": {
+    "runner": "studies",
+    "case": "sent-45-total-history",
+    "seed": 1234,
+    "groups": [
+      "history"
+    ],
+    "description": "SENT45, maximum of summed modal energies",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/sent-45-total-history/result/run.json"
+  },
+  "openhole-30-net-small": {
+    "runner": "studies",
+    "case": "openhole-30-net-small",
+    "seed": 1234,
+    "groups": [
+      "network"
+    ],
+    "description": "Open-hole 30 degrees, 2-64-64-32-3, seed 1234",
+    "layers": [
+      2,
+      64,
+      64,
+      32,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-net-small/result/run.json"
+  },
+  "openhole-30-net-mid": {
+    "runner": "studies",
+    "case": "openhole-30-net-mid",
+    "seed": 1234,
+    "groups": [
+      "network",
+      "initialization"
+    ],
+    "description": "Open-hole 30 degrees, 2-128-128-64-3, seed 1234",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30/result/run.json"
+  },
+  "openhole-30-net-large": {
+    "runner": "studies",
+    "case": "openhole-30-net-large",
+    "seed": 1234,
+    "groups": [
+      "network"
+    ],
+    "description": "Open-hole 30 degrees, 2-128-128-128-64-3, seed 1234",
+    "layers": [
+      2,
+      128,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-net-large/result/run.json"
+  },
+  "openhole-30-seed-2026": {
+    "runner": "studies",
+    "case": "openhole-30-seed-2026",
+    "seed": 2026,
+    "groups": [
+      "initialization"
+    ],
+    "description": "Open-hole 30 degrees, reference architecture, seed 2026",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-seed-2026/result/run.json"
+  },
+  "openhole-30-seed-7": {
+    "runner": "studies",
+    "case": "openhole-30-seed-7",
+    "seed": 7,
+    "groups": [
+      "initialization"
+    ],
+    "description": "Open-hole 30 degrees, reference architecture, seed 7",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-seed-7/result/run.json"
+  },
+  "openhole-30-seed-42": {
+    "runner": "studies",
+    "case": "openhole-30-seed-42",
+    "seed": 42,
+    "groups": [
+      "initialization"
+    ],
+    "description": "Open-hole 30 degrees, reference architecture, seed 42",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-seed-42/result/run.json"
+  },
+  "openhole-30-seed-31415": {
+    "runner": "studies",
+    "case": "openhole-30-seed-31415",
+    "seed": 31415,
+    "groups": [
+      "initialization"
+    ],
+    "description": "Open-hole 30 degrees, reference architecture, seed 31415",
+    "layers": [
+      2,
+      128,
+      128,
+      64,
+      3
+    ],
+    "archived_case": "output/20261201_revision_gpu_batch/runs/dem/openhole-30-seed-31415/result/run.json"
+  }
+}
