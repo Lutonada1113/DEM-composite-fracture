@@ -23,21 +23,21 @@ python run_case.py interface-weak --check
 
 `bash run_platform.sh main` 按顺序运行下表 13 个工况。铺层验证和返修对照组分别启动，见后续小节。
 
-| 算例 | 单独运行命令 | 配置 |
+| 算例 | 单独运行命令 |
 | --- | --- | --- |
-| SENT 30° | `python run_case.py sent-30` | 30° 宽缺口网格，β = 300 |
-| SENT 45° | `python run_case.py sent-45` | 45° 宽缺口网格，β = 300 |
-| SENT 60° | `python run_case.py sent-60` | 60° 宽缺口网格，β = 300 |
-| SENT 90° | `python run_case.py sent-90` | 90° 宽缺口网格，β = 300 |
-| 圆孔板 0° | `python run_case.py openhole-0` | 名义网格尺寸 0.15 mm |
-| 圆孔板 15° | `python run_case.py openhole-15` | 名义网格尺寸 0.15 mm |
-| 圆孔板 30° | `python run_case.py openhole-30` | 名义网格尺寸 0.15 mm |
-| 圆孔板 45° | `python run_case.py openhole-45` | 名义网格尺寸 0.15 mm |
-| 圆孔板 60° | `python run_case.py openhole-60` | 名义网格尺寸 0.15 mm |
-| 等面积圆孔 | `python run_case.py hole-C` | 位移增量 0.005 mm |
-| 等面积三角孔 | `python run_case.py hole-T` | 位移增量 0.005 mm，用于力–位移曲线 |
-| 等面积方孔 | `python run_case.py hole-S` | 位移增量 0.005 mm |
-| 弱界面板 | `python run_case.py interface-weak` | 局部 B 样条增强，驱动力罚项关闭 |
+| SENT 30° | `python run_case.py sent-30` |
+| SENT 45° | `python run_case.py sent-45` |
+| SENT 60° | `python run_case.py sent-60` |
+| SENT 90° | `python run_case.py sent-90` |
+| 圆孔板 0° | `python run_case.py openhole-0` |
+| 圆孔板 15° | `python run_case.py openhole-15` |
+| 圆孔板 30° | `python run_case.py openhole-30` |
+| 圆孔板 45° | `python run_case.py openhole-45` |
+| 圆孔板 60° | `python run_case.py openhole-60` |
+| 等面积圆孔 | `python run_case.py hole-C` |
+| 等面积三角孔 | `python run_case.py hole-T` |
+| 等面积方孔 | `python run_case.py hole-S` |
+| 弱界面板 | `python run_case.py interface-weak` |
 
 也可按类运行 `bash run_platform.sh sent`、`bash run_platform.sh openhole` 或 `bash run_platform.sh hole-shapes`。圆孔板工况名称中的角度从竖直方向量起，配置文件中的 `theta_x_deg` 从全局 x 轴量起。例如，`openhole-30` 对应 `theta_x_deg = 60.0`。
 
